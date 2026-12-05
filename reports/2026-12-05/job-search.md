@@ -1168,13 +1168,14 @@
 
 
 
+
 ## 📋 Bảng tổng hợp vị trí đang mở & cần chú ý (Quét tự động)
 
 | # | Nguồn | Công ty | Vị trí tuyển dụng | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Ngày đăng | Link chi tiết |
 |---|-------|---------|--------------------|-------|-----------|------------------|-----------|-----------|---------------|
-| 1 | LinkedIn | **Physical Robotics** | HCMC_Intern/ Junior/ Senior AI Engineer-Physical AI for Humanoid Robotics | Junior | AI/LLM Application | ≥ 1 năm |  | 6 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4489607459/) |
-| 2 | LinkedIn | **Axon Active - Agile Software Development Company** | AI Engineer (Sign-on Bonus 50M VND) | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | 11 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4497387946/) |
-| 3 | LinkedIn | **EON TECH** | Software Engineering Internship | Intern | Software Engineer | Không ghi số năm |  | 14 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4497378819/) |
+| 1 | LinkedIn | **Physical Robotics** | HCMC_Intern/ Junior/ Senior AI Engineer-Physical AI for Humanoid Robotics | Junior | AI/LLM Application | ≥ 1 năm |  | 13 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4489607459/) |
+| 2 | LinkedIn | **JD.COM** | Warehousing (JD Vanguard Graduate Program) | Fresher | Graduate/Fresher Program | Không ghi số năm |  | 13 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4497536045/) |
+| 3 | LinkedIn | **EON TECH** | Software Engineering Internship | Intern | Software Engineer | Không ghi số năm |  | 21 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4497378819/) |
 | 4 | VietnamWorks | **Loyalversal** | Junior/Middle Fullstack Developer | Junior | Fullstack | ≥ 1 năm |  | 1 days ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/junior-middle-fullstack-developer-1796287063674379830-2138360-jv) |
 | 5 | LinkedIn | **DXC Technology** | Junior Java Developer (Mandarin) | Junior | Java/Spring | ≥ 1 năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4436537443/) |
 | 6 | LinkedIn | **ShopBack** | Software Engineer Intern - Backend | Intern | Backend | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4471268591/) |
@@ -1195,7 +1196,7 @@
 | 21 | UIT Forum | **N/A** | [Bosch HcP – Internship] Preventive Maintenance Planning Intern (Data Analysis Focus) | Intern | IT (chung) | Không ghi số năm | 💰 có lương | 21 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/bosch-hcp-internship-preventive-maintenance-planning-intern-data-analysis-focus/165068) |
 | 22 | UIT Forum | **N/A** | Thực tập sinh Triển khai phần mềm - Website (có lương) | Intern | Software Engineer | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 23 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/thuc-tap-sinh-trien-khai-phan-mem-website-co-luong/165040) |
 | 23 | FIT HCMUS | **N/A** | Nexlab Forge Program · 12 tuần · 4 intern · 2 vị trí | Intern | IT (chung) | Không ghi số năm |  | 23 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17662) |
-| 24 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 12 hours ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
+| 24 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 18 hours ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
 | 25 | UIT Forum | **N/A** | Associate Forward Deployed Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 2 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/associate-forward-deployed-engineer/165305) |
 | 26 | LinkedIn | **Canonical** | Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4487868311/) |
 | 27 | UIT Forum | **N/A** | TMA Tech Group tuyển thực tập sinh ngành CNTT Quý 4 - 2026 | Chưa rõ — xem JD | IT (chung) | Không ghi số năm |  | 3 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tma-tech-group-tuyen-thuc-tap-sinh-nganh-cntt-quy-4-2026/165291) |
