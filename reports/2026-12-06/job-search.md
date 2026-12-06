@@ -1171,11 +1171,12 @@
 
 
 
+
 ## 📋 Bảng tổng hợp vị trí đang mở & cần chú ý (Quét tự động)
 
 | # | Nguồn | Công ty | Vị trí tuyển dụng | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Ngày đăng | Link chi tiết |
 |---|-------|---------|--------------------|-------|-----------|------------------|-----------|-----------|---------------|
-| 1 | LinkedIn | **PI ASSOCIATES** | PYTHON SOFTWARE ENGINEER (Junior / Fresher) | Fresher | Software Engineer | Không ghi số năm |  | 1 hour ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4498907812/) |
+| 1 | LinkedIn | **PI ASSOCIATES** | PYTHON SOFTWARE ENGINEER (Junior / Fresher) | Fresher | Software Engineer | Không ghi số năm |  | 7 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4498907812/) |
 | 2 | LinkedIn | **JD.COM** | Warehousing (JD Vanguard Graduate Program) | Fresher | Graduate/Fresher Program | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4497536045/) |
 | 3 | VietnamWorks | **Loyalversal** | Junior/Middle Fullstack Developer | Junior | Fullstack | ≥ 1 năm |  | 2 days ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/junior-middle-fullstack-developer-1796287063674379830-2138360-jv) |
 | 4 | LinkedIn | **DXC Technology** | Junior Java Developer (Mandarin) | Junior | Java/Spring | ≥ 1 năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4436537443/) |
@@ -1199,13 +1200,12 @@
 | 22 | FIT HCMUS | **N/A** | Nexlab Forge Program · 12 tuần · 4 intern · 2 vị trí | Intern | IT (chung) | Không ghi số năm |  | 24 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17662) |
 | 23 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 1 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
 | 24 | UIT Forum | **N/A** | Associate Forward Deployed Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 3 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/associate-forward-deployed-engineer/165305) |
-| 25 | LinkedIn | **Canonical** | Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4487868311/) |
-| 26 | UIT Forum | **N/A** | TMA Tech Group tuyển thực tập sinh ngành CNTT Quý 4 - 2026 | Chưa rõ — xem JD | IT (chung) | Không ghi số năm |  | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tma-tech-group-tuyen-thuc-tap-sinh-nganh-cntt-quy-4-2026/165291) |
-| 27 | LinkedIn | **VMO** | [Onsite Japan] Backend Java/ Kotlin (Good English) | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4496568737/) |
-| 28 | VietnamWorks | **Yakjin Ho Chi Minh Company Limited** | Nexacro Developer | Chưa rõ — xem JD | Software Engineer | 0 năm (nhận fresher) |  | 5 days ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/nexacro-developer-1796019761774330744-2136485-jv) |
-| 29 | LinkedIn | **WorldQuant** | Quantitative Developer | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 5 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4454547662/) |
-| 30 | FIT HCMUS | **N/A** | BẠN NHẬN ĐƯỢC GÌ VỚI VỊ TRÍ GLOBAL SERVICE ENGINEER TẠI LAM RESEARCH TAIWAN 🇹🇼? | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 9 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17688) |
-| 31 | UIT Forum | **N/A** | 🚀 Young Tech Talent Program 2026 | Chưa rõ — xem JD | Graduate/Fresher Program | ≥ 1.5 năm |  | 24 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/young-tech-talent-program-2026/165037) |
+| 25 | UIT Forum | **N/A** | TMA Tech Group tuyển thực tập sinh ngành CNTT Quý 4 - 2026 | Chưa rõ — xem JD | IT (chung) | Không ghi số năm |  | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tma-tech-group-tuyen-thuc-tap-sinh-nganh-cntt-quy-4-2026/165291) |
+| 26 | LinkedIn | **VMO** | [Onsite Japan] Backend Java/ Kotlin (Good English) | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4496568737/) |
+| 27 | VietnamWorks | **Yakjin Ho Chi Minh Company Limited** | Nexacro Developer | Chưa rõ — xem JD | Software Engineer | 0 năm (nhận fresher) |  | 5 days ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/nexacro-developer-1796019761774330744-2136485-jv) |
+| 28 | LinkedIn | **WorldQuant** | Quantitative Developer | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 5 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4454547662/) |
+| 29 | FIT HCMUS | **N/A** | BẠN NHẬN ĐƯỢC GÌ VỚI VỊ TRÍ GLOBAL SERVICE ENGINEER TẠI LAM RESEARCH TAIWAN 🇹🇼? | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 9 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17688) |
+| 30 | UIT Forum | **N/A** | 🚀 Young Tech Talent Program 2026 | Chưa rõ — xem JD | Graduate/Fresher Program | ≥ 1.5 năm |  | 24 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/young-tech-talent-program-2026/165037) |
 
 
 *Lưu ý: Bảng trên được cập nhật tự động bằng script quét. Để xem phân tích chuyên sâu cho từng vị trí, vui lòng đối chiếu với phần mô tả ở trên.*

@@ -1,7 +1,7 @@
 # 🔍 LinkedIn Auto-Scan Report - 2026-12-06
 
 ## 📊 Summary
-- **Total unique relevant jobs found**: 15
+- **Total unique relevant jobs found**: 14
 - 🧹 *Đã đọc description: loại 14 job yêu cầu trên 2 năm kinh nghiệm (yêu cầu ghi "ưu tiên/preferred/a plus" không bị loại)*
 - 🎯 *Phạm vi: Intern / Fresher / Junior / Entry level — Java, Backend, Fullstack, .NET, AI, QA Automation, Software Engineer*
 - 📅 *Sắp xếp: job ghi rõ Intern/Fresher/Junior/Entry lên trước, sau đó là job chưa rõ level; trong mỗi nhóm mới nhất → cũ nhất*
@@ -9,7 +9,7 @@
 ## 📋 Job Listings
 | # | Job Title | Company | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Location | Posted Date | Direct LinkedIn Link |
 |---|-----------|---------|-------|-----------|------------------|-----------|----------|-------------|----------------------|
-| 1 | **PYTHON SOFTWARE ENGINEER (Junior / Fresher)** | PI ASSOCIATES | Fresher | Software Engineer | Không ghi số năm |  | Quận 1, Ho Chi Minh City, Vietnam | 1 hour ago | [Link](https://www.linkedin.com/jobs/view/4498907812/) |
+| 1 | **PYTHON SOFTWARE ENGINEER (Junior / Fresher)** | PI ASSOCIATES | Fresher | Software Engineer | Không ghi số năm |  | Quận 1, Ho Chi Minh City, Vietnam | 7 hours ago | [Link](https://www.linkedin.com/jobs/view/4498907812/) |
 | 2 | **Warehousing (JD Vanguard Graduate Program)** | JD.COM | Fresher | Graduate/Fresher Program | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4497536045/) |
 | 3 | **Junior Java Developer (Mandarin)** | DXC Technology | Junior | Java/Spring | ≥ 1 năm |  | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4436537443/) |
 | 4 | **Software Engineer Intern - Backend** | ShopBack | Intern | Backend | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4471268591/) |
@@ -21,9 +21,8 @@
 | 10 | **Software Developer Intern (C++)** | Endava | Intern | Software Engineer | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4495925508/) |
 | 11 | **[ TIGER TRIBE ] - FRONTEND DEVELOPER INTERN** | Tiger Tribe (A HEINEKEN Company) | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4495933181/) |
 | 12 | **QA Automation Intern** | Motorola Solutions | Intern | QA/Test Automation | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4480895120/) |
-| 13 | **Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)** | Canonical | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4487868311/) |
-| 14 | **[Onsite Japan] Backend Java/ Kotlin (Good English)** | VMO | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4496568737/) |
-| 15 | **Quantitative Developer** | WorldQuant | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4454547662/) |
+| 13 | **[Onsite Japan] Backend Java/ Kotlin (Good English)** | VMO | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4496568737/) |
+| 14 | **Quantitative Developer** | WorldQuant | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4454547662/) |
 
 ## 🚫 Đã loại vì JD yêu cầu trên 2 năm kinh nghiệm (14)
 | # | Job Title | Company | Yêu cầu | Trích JD | Link |
