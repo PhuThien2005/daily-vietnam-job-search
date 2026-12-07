@@ -9,17 +9,17 @@
 ## 📋 Job Listings
 | # | Job Title | Company | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Location | Posted Date | Direct LinkedIn Link |
 |---|-----------|---------|-------|-----------|------------------|-----------|----------|-------------|----------------------|
-| 1 | **AI Developer Intern** | EON TECH | Intern | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 14 hours ago | [Link](https://www.linkedin.com/jobs/view/4456142142/) |
+| 1 | **AI Developer Intern** | EON TECH | Intern | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 20 hours ago | [Link](https://www.linkedin.com/jobs/view/4456142142/) |
 | 2 | **PYTHON SOFTWARE ENGINEER (Junior / Fresher)** | PI ASSOCIATES | Fresher | Software Engineer | Không ghi số năm |  | Quận 1, Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4498907812/) |
 | 3 | **Junior Java Developer (Mandarin)** | DXC Technology | Junior | Java/Spring | ≥ 1 năm |  | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4436537443/) |
-| 4 | **Junior Java Developer** | DXC Technology | Junior | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4497611170/) |
-| 5 | **AI Engineer Intern – With Allowance** | Rosenxt Group | Intern | AI/LLM Application | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4495950843/) |
-| 6 | **(Intern) Applied AI Engineer** | Circa Pharmacy | Intern | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4494808609/) |
-| 7 | **[ APAC D&A HUB ] - DATA ENGINEER INTERN** | Tiger Tribe (A HEINEKEN Company) | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4495916793/) |
+| 4 | **AI Engineer Intern – With Allowance** | Rosenxt Group | Intern | AI/LLM Application | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4495950843/) |
+| 5 | **Junior Java Developer** | DXC Technology | Junior | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4497611170/) |
+| 6 | **AI Engineer** | Global Fashion Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4495175374/) |
+| 7 | **(Intern) Applied AI Engineer** | Circa Pharmacy | Intern | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4494808609/) |
 | 8 | **Software Developer Intern (C++)** | Endava | Intern | Software Engineer | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4495925508/) |
-| 9 | **QA Automation Intern** | Motorola Solutions | Intern | QA/Test Automation | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4480895120/) |
+| 9 | **[ APAC D&A HUB ] - DATA ENGINEER INTERN** | Tiger Tribe (A HEINEKEN Company) | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4495916793/) |
 | 10 | **[ TIGER TRIBE ] - FRONTEND DEVELOPER INTERN** | Tiger Tribe (A HEINEKEN Company) | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4495933181/) |
-| 11 | **Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)** | Canonical | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4487868311/) |
+| 11 | **MTE Software Engineer** | Ampere | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 12 hours ago | [Link](https://www.linkedin.com/jobs/view/4474719584/) |
 | 12 | **[Onsite Japan] Backend Java/ Kotlin (Good English)** | VMO | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4496568737/) |
 | 13 | **Quantitative Developer** | WorldQuant | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4454547662/) |
 
