@@ -1,7 +1,7 @@
 # 🔍 LinkedIn Auto-Scan Report - 2026-12-18
 
 ## 📊 Summary
-- **Total unique relevant jobs found**: 15
+- **Total unique relevant jobs found**: 17
 - 🧹 *Đã đọc description: loại 12 job yêu cầu trên 2 năm kinh nghiệm (yêu cầu ghi "ưu tiên/preferred/a plus" không bị loại)*
 - 🎯 *Phạm vi: Intern / Fresher / Junior / Entry level — Java, Backend, Fullstack, .NET, AI, QA Automation, Software Engineer*
 - 📅 *Sắp xếp: job ghi rõ Intern/Fresher/Junior/Entry lên trước, sau đó là job chưa rõ level; trong mỗi nhóm mới nhất → cũ nhất*
@@ -9,21 +9,23 @@
 ## 📋 Job Listings
 | # | Job Title | Company | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Location | Posted Date | Direct LinkedIn Link |
 |---|-----------|---------|-------|-----------|------------------|-----------|----------|-------------|----------------------|
-| 1 | **Junior Java Developer (Mandarin)** | DXC Technology | Junior | Java/Spring | ≥ 6 tháng |  | Ho Chi Minh City, Vietnam | 8 hours ago | [Link](https://www.linkedin.com/jobs/view/4477983512/) |
-| 2 | **(Junior/Middle) Software Tester (Automation & Manual)** | GreenNode | Junior | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 12 hours ago | [Link](https://www.linkedin.com/jobs/view/4502366109/) |
-| 3 | **Software Engineering Intern, Cosmos Engineering - 2027** | NVIDIA | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 14 hours ago | [Link](https://www.linkedin.com/jobs/view/4502332817/) |
-| 4 | **AI-Driven Full Stack Intern (C#/.NET)** | Hitachi Digital Services | Intern | Fullstack | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 21 hours ago | [Link](https://www.linkedin.com/jobs/view/4502307341/) |
+| 1 | **Junior Java Developer (Mandarin)** | DXC Technology | Junior | Java/Spring | ≥ 6 tháng |  | Ho Chi Minh City, Vietnam | 11 hours ago | [Link](https://www.linkedin.com/jobs/view/4477983512/) |
+| 2 | **(Junior/Middle) Software Tester (Automation & Manual)** | GreenNode | Junior | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 15 hours ago | [Link](https://www.linkedin.com/jobs/view/4502366109/) |
+| 3 | **Software Engineering Intern, Cosmos Engineering - 2027** | NVIDIA | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 18 hours ago | [Link](https://www.linkedin.com/jobs/view/4502332817/) |
+| 4 | **AI-Driven Full Stack Intern (C#/.NET)** | Hitachi Digital Services | Intern | Fullstack | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4502307341/) |
 | 5 | **System Development Engineer Intern** | Motorola Solutions | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4503030335/) |
 | 6 | **2027 APAC Graduate Programme – Global Markets** | BNP Paribas | Fresher | Graduate/Fresher Program | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4503029432/) |
-| 7 | **Full-Stack Java Developer** | Hitachi Digital Services | Entry (LinkedIn) | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City Metropolitan Area | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4501291651/) |
+| 7 | **Junior RPA Developer (Quận 1)HCM** | HPT Vietnam Corporation | Junior | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4502600481/) |
 | 8 | **The Next Alpha 2027 - Full-Stack Developer Trainee Program** | OptiSigns Inc. | Intern | Fullstack | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4501903780/) |
-| 9 | **AI Engineer 5A** | Masan Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4501949002/) |
-| 10 | **Software Engineer Intern, AI Agent Platform - Summer 2027** | NVIDIA | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4500555400/) |
-| 11 | **Software Developers** | Netcompany | Entry (LinkedIn) | Software Engineer | > 1 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4437682590/) |
-| 12 | **Java Software Engineer** | Ant International | Entry (LinkedIn) | Java/Spring | ≥ 1 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4499792356/) |
-| 13 | **Software Developer** | Motorola Solutions | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4483026469/) |
-| 14 | **Java EE/JavaScript Developer (Japanese speaking)** | Amaris Consulting / Part of Mantu | Chưa rõ — xem JD | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4493963714/) |
-| 15 | **Java Software Engineer Singapore** | PERSOL APAC | Chưa rõ — xem JD | Java/Spring | Chưa đọc được JD |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4488399286/) |
+| 9 | **Full-Stack Java Developer** | Hitachi Digital Services | Entry (LinkedIn) | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City Metropolitan Area | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4501291651/) |
+| 10 | **AI Engineer 5A** | Masan Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4501949002/) |
+| 11 | **Software Engineer Intern, AI Agent Platform - Summer 2027** | NVIDIA | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4500555400/) |
+| 12 | **Software Developers** | Netcompany | Entry (LinkedIn) | Software Engineer | > 1 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4437682590/) |
+| 13 | **Java Software Engineer** | Ant International | Entry (LinkedIn) | Java/Spring | ≥ 1 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4499792356/) |
+| 14 | **Software Developer** | Motorola Solutions | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4483026469/) |
+| 15 | **Engineer I - CAD** | Microchip Technology Inc. | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4486853849/) |
+| 16 | **Java EE/JavaScript Developer (Japanese speaking)** | Amaris Consulting / Part of Mantu | Chưa rõ — xem JD | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4493963714/) |
+| 17 | **Automation Software Developer** | Astek Vietnam | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City Metropolitan Area | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4438792479/) |
 
 ## 🚫 Đã loại vì JD yêu cầu trên 2 năm kinh nghiệm (12)
 | # | Job Title | Company | Yêu cầu | Trích JD | Link |
@@ -39,4 +41,4 @@
 | 9 | Software Engineer (Flutter / Dart), Edge & Desktop Mobile Applications | Motorola Solutions | ≥ 3 năm | 3+ years of software development experience, with strong Dart/Flutter and solid knowledge of mobile app architecture (BLoC/Cubit, Clean Architecture, dependency | [Link](https://www.linkedin.com/jobs/view/4494123098/) |
 | 10 | Software Developer (.NET,C++,C#) | Hansen Technologies | ≥ 4 năm | 4+ years of experience in software development, ideally within complex enterprise environments. | [Link](https://www.linkedin.com/jobs/view/4449745472/) |
 | 11 | .NET Fullstack Developer (AI Agent Project) | Amaris Consulting / Part of Mantu | ≥ 4 năm | Minimum 4 years of experience in software development using .NET/C# | [Link](https://www.linkedin.com/jobs/view/4501310644/) |
-| 12 | Dotnet Developer (HN/HCM) | Tinhvan Software JSC. | ≥ 4 năm | 4+ years of experience in .NET Development. | [Link](https://www.linkedin.com/jobs/view/4500122445/) |
+| 12 | Java Software Engineer Singapore | PERSOL APAC | ≥ 3 năm | Experience: 3-12 years | [Link](https://www.linkedin.com/jobs/view/4488399286/) |
