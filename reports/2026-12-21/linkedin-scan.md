@@ -1,7 +1,7 @@
 # 🔍 LinkedIn Auto-Scan Report - 2026-12-21
 
 ## 📊 Summary
-- **Total unique relevant jobs found**: 20
+- **Total unique relevant jobs found**: 21
 - 🧹 *Đã đọc description: loại 16 job yêu cầu trên 2 năm kinh nghiệm (yêu cầu ghi "ưu tiên/preferred/a plus" không bị loại)*
 - 🎯 *Phạm vi: Intern / Fresher / Junior / Entry level — Java, Backend, Fullstack, .NET, AI, QA Automation, Software Engineer*
 - 📅 *Sắp xếp: job ghi rõ Intern/Fresher/Junior/Entry lên trước, sau đó là job chưa rõ level; trong mỗi nhóm mới nhất → cũ nhất*
@@ -19,16 +19,17 @@
 | 8 | **(Junior/Middle) Software Tester (Automation & Manual)** | GreenNode | Junior | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4502366109/) |
 | 9 | **System Development Engineer Intern** | Motorola Solutions | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4503030335/) |
 | 10 | **Full-Stack .NET Developer Consultant / .NET & Angular / On-site** | Amaris Consulting / Part of Mantu | Entry (LinkedIn) | Fullstack | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4503076888/) |
-| 11 | **Full-Stack Java Developer** | Hitachi Digital Services | Entry (LinkedIn) | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City Metropolitan Area | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4501291651/) |
-| 12 | **Junior RPA Developer (Quận 1)HCM** | HPT Vietnam Corporation | Junior | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4502600481/) |
-| 13 | **The Next Alpha 2027 - Full-Stack Developer Trainee Program** | OptiSigns Inc. | Intern | Fullstack | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4501903780/) |
-| 14 | **AI Engineer 5A** | Masan Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4501949002/) |
-| 15 | **Software Engineer C++** | OPSWAT | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4479785669/) |
-| 16 | **Shopify Developer** | YETI | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4487713522/) |
-| 17 | **Analytics Engineer** | Joon Solutions | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4502153821/) |
-| 18 | **Data Engineer** | Masan Group | Chưa rõ — xem JD | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4502375091/) |
-| 19 | **Outsystems Engineer** | Jumpstart Disruptive Innovations (JDI) | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4502112331/) |
-| 20 | **Engineer I - CAD** | Microchip Technology Inc. | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4486853849/) |
+| 11 | **2027 APAC Graduate Programme – Global Markets** | BNP Paribas | Fresher | Graduate/Fresher Program | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4503029432/) |
+| 12 | **Full-Stack Java Developer** | Hitachi Digital Services | Entry (LinkedIn) | Java/Spring | ≥ 2 năm |  | Ho Chi Minh City Metropolitan Area | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4501291651/) |
+| 13 | **Junior RPA Developer (Quận 1)HCM** | HPT Vietnam Corporation | Junior | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 5 days ago | [Link](https://www.linkedin.com/jobs/view/4502600481/) |
+| 14 | **The Next Alpha 2027 - Full-Stack Developer Trainee Program** | OptiSigns Inc. | Intern | Fullstack | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4501903780/) |
+| 15 | **AI Engineer 5A** | Masan Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4501949002/) |
+| 16 | **Software Engineer C++** | OPSWAT | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4479785669/) |
+| 17 | **Shopify Developer** | YETI | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4487713522/) |
+| 18 | **Analytics Engineer** | Joon Solutions | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4502153821/) |
+| 19 | **Data Engineer** | Masan Group | Chưa rõ — xem JD | Software Engineer | ≥ 1 năm |  | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4502375091/) |
+| 20 | **Outsystems Engineer** | Jumpstart Disruptive Innovations (JDI) | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4502112331/) |
+| 21 | **Engineer I - CAD** | Microchip Technology Inc. | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 4 days ago | [Link](https://www.linkedin.com/jobs/view/4486853849/) |
 
 ## 🚫 Đã loại vì JD yêu cầu trên 2 năm kinh nghiệm (16)
 | # | Job Title | Company | Yêu cầu | Trích JD | Link |
