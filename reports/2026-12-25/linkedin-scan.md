@@ -1,7 +1,7 @@
 # 🔍 LinkedIn Auto-Scan Report - 2026-12-25
 
 ## 📊 Summary
-- **Total unique relevant jobs found**: 21
+- **Total unique relevant jobs found**: 20
 - 🧹 *Đã đọc description: loại 16 job yêu cầu trên 2 năm kinh nghiệm (yêu cầu ghi "ưu tiên/preferred/a plus" không bị loại)*
 - 🎯 *Phạm vi: Intern / Fresher / Junior / Entry level — Java, Backend, Fullstack, .NET, AI, QA Automation, Software Engineer*
 - 📅 *Sắp xếp: job ghi rõ Intern/Fresher/Junior/Entry lên trước, sau đó là job chưa rõ level; trong mỗi nhóm mới nhất → cũ nhất*
@@ -9,27 +9,26 @@
 ## 📋 Job Listings
 | # | Job Title | Company | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Location | Posted Date | Direct LinkedIn Link |
 |---|-----------|---------|-------|-----------|------------------|-----------|----------|-------------|----------------------|
-| 1 | **Junior Developer (C++/ Python)** | Endava | Junior | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 3 hours ago | [Link](https://www.linkedin.com/jobs/view/4504999543/) |
-| 2 | **AUTOMATION TESTER (JUNIOR – MIDDLE)** | MTA Solutions Global | Junior | QA/Test Automation | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 9 hours ago | [Link](https://www.linkedin.com/jobs/view/4504976696/) |
-| 3 | **Software Engineer (C/C++)** | WorldQuant | Entry (LinkedIn) | Software Engineer | ≥ 2 năm |  | Củ Chi, Ho Chi Minh City, Vietnam | 16 hours ago | [Link](https://www.linkedin.com/jobs/view/4506122456/) |
-| 4 | **Full-stack Engineer (Front-end focus)** | WorldQuant | Entry (LinkedIn) | Fullstack | Không ghi số năm |  | Củ Chi, Ho Chi Minh City, Vietnam | 16 hours ago | [Link](https://www.linkedin.com/jobs/view/4506112905/) |
-| 5 | **Data Engineer Internship** | EON TECH | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 20 hours ago | [Link](https://www.linkedin.com/jobs/view/4504923417/) |
+| 1 | **Junior Developer (C++/ Python)** | Endava | Junior | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 8 hours ago | [Link](https://www.linkedin.com/jobs/view/4504999543/) |
+| 2 | **AUTOMATION TESTER (JUNIOR – MIDDLE)** | MTA Solutions Global | Junior | QA/Test Automation | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 14 hours ago | [Link](https://www.linkedin.com/jobs/view/4504976696/) |
+| 3 | **Software Engineer (C/C++)** | WorldQuant | Entry (LinkedIn) | Software Engineer | ≥ 2 năm |  | Củ Chi, Ho Chi Minh City, Vietnam | 21 hours ago | [Link](https://www.linkedin.com/jobs/view/4506122456/) |
+| 4 | **Full-stack Engineer (Front-end focus)** | WorldQuant | Entry (LinkedIn) | Fullstack | Không ghi số năm |  | Củ Chi, Ho Chi Minh City, Vietnam | 21 hours ago | [Link](https://www.linkedin.com/jobs/view/4506112905/) |
+| 5 | **Data Engineer Internship** | EON TECH | Intern | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4504923417/) |
 | 6 | **Java Developer (JavaEE, Spring Boot)** | CEVA Logistics | Entry (LinkedIn) | Java/Spring | Không ghi số năm |  | Tân Bình, Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4503586350/) |
 | 7 | **(Junior) Engineering Developer** | Akselos | Junior | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4503585620/) |
 | 8 | **Dotnet Developer (.NET core, Azure Cloud)** | CEVA Logistics | Entry (LinkedIn) | .NET/C# | ≥ 2 năm |  | Tân Bình, Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4503582602/) |
 | 9 | **Full-stack Developer (.NET, Angular)** | DXC Technology | Entry (LinkedIn) | Fullstack | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4505621120/) |
 | 10 | **AI Engineer** | Global Fashion Group | Entry (LinkedIn) | AI/LLM Application | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4495175374/) |
-| 11 | **Thực tập sinh kiểm thử phần mềm** | Fusion Marketing | Intern | Software Engineer | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | District 3, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4505436333/) |
-| 12 | **AI Engineer Intern (Project: Talking Toy)** | Gameloft Saigon | Intern | AI/LLM Application | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4503168979/) |
-| 13 | **Web Developer Intern** | Ematic Solutions | Intern | Software Engineer | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4505193952/) |
-| 14 | **Dotnet Developer (Azure, English)** | CEVA Logistics | Entry (LinkedIn) | .NET/C# | ≥ 1 năm |  | Tân Bình, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4503174788/) |
-| 15 | **Future Talent - Automation Engineer** | Tetra Pak | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | Bính Dương, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4500665452/) |
-| 16 | **Future Talent - WCM Engineer** | Tetra Pak | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | Bính Dương, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4500654552/) |
-| 17 | **VN / CW / PHP Engineer** | CBTW APAC | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4504570543/) |
-| 18 | **Software Developer (.NET, Angular)** | DXC Technology | Entry (LinkedIn) | .NET/C# | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4503928182/) |
-| 19 | **Software Engineer (Java/Python)** | WorldQuant | Chưa rõ — xem JD | Java/Spring | 0 năm (nhận fresher) |  | Củ Chi, Ho Chi Minh City, Vietnam | 16 hours ago | [Link](https://www.linkedin.com/jobs/view/4506128231/) |
-| 20 | **Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)** | Canonical | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4487868311/) |
-| 21 | **Java Software Engineer** | Dynamics365Lab.io | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4503645347/) |
+| 11 | **Web Developer Intern** | Ematic Solutions | Intern | Software Engineer | Không ghi số năm | 💰 có lương | Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4505193952/) |
+| 12 | **Dotnet Developer (Azure, English)** | CEVA Logistics | Entry (LinkedIn) | .NET/C# | ≥ 1 năm |  | Tân Bình, Ho Chi Minh City, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4503174788/) |
+| 13 | **Future Talent - Automation Engineer** | Tetra Pak | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | Bính Dương, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4500665452/) |
+| 14 | **Future Talent - WCM Engineer** | Tetra Pak | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | Bính Dương, Vietnam | 2 days ago | [Link](https://www.linkedin.com/jobs/view/4500654552/) |
+| 15 | **AI Engineer Intern (Project: Talking Toy)** | Gameloft Saigon | Intern | AI/LLM Application | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4504573853/) |
+| 16 | **VN / CW / PHP Engineer** | CBTW APAC | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | Ho Chi Minh City Metropolitan Area | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4504570543/) |
+| 17 | **Software Developer (.NET, Angular)** | DXC Technology | Entry (LinkedIn) | .NET/C# | ≥ 2 năm |  | Ho Chi Minh City, Vietnam | 6 days ago | [Link](https://www.linkedin.com/jobs/view/4503928182/) |
+| 18 | **Software Engineer (Java/Python)** | WorldQuant | Chưa rõ — xem JD | Java/Spring | 0 năm (nhận fresher) |  | Củ Chi, Ho Chi Minh City, Vietnam | 21 hours ago | [Link](https://www.linkedin.com/jobs/view/4506128231/) |
+| 19 | **Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)** | Canonical | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 1 day ago | [Link](https://www.linkedin.com/jobs/view/4487868311/) |
+| 20 | **Java Software Engineer** | Dynamics365Lab.io | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | Ho Chi Minh City, Vietnam | 3 days ago | [Link](https://www.linkedin.com/jobs/view/4503645347/) |
 
 ## 🚫 Đã loại vì JD yêu cầu trên 2 năm kinh nghiệm (16)
 | # | Job Title | Company | Yêu cầu | Trích JD | Link |
