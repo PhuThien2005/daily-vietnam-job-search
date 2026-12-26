@@ -1229,19 +1229,20 @@
 
 
 
+
 ## 📋 Bảng tổng hợp vị trí đang mở & cần chú ý (Quét tự động)
 
 | # | Nguồn | Công ty | Vị trí tuyển dụng | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Ngày đăng | Link chi tiết |
 |---|-------|---------|--------------------|-------|-----------|------------------|-----------|-----------|---------------|
-| 1 | LinkedIn | **HCLTech Vietnam** | Machine Learning Engineer (Credit Risk) | Entry (LinkedIn) | AI/LLM Application | ≥ 4 năm (ưu tiên) |  | 9 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505252160/) |
-| 2 | LinkedIn | **Vidimi - Rewards Marketing Platform** | Back-End Developer Intern | Intern | Backend | Không ghi số năm | 🎯 chuyển chính thức | 12 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505250066/) |
+| 1 | LinkedIn | **HCLTech Vietnam** | Machine Learning Engineer (Credit Risk) | Entry (LinkedIn) | AI/LLM Application | ≥ 4 năm (ưu tiên) |  | 14 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505252160/) |
+| 2 | LinkedIn | **Vidimi - Rewards Marketing Platform** | Back-End Developer Intern | Intern | Backend | Không ghi số năm | 🎯 chuyển chính thức | 17 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505250066/) |
 | 3 | FIT HCMUS | **N/A** | Fullstack Engineer (AI Agentic) · AI Engineer (fullstack path) Junior / Fresher / Intern | Intern | Fullstack | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 1 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17734) |
 | 4 | LinkedIn | **WorldQuant** | Software Engineer (Java/Python) | Entry (LinkedIn) | Java/Spring | 0 năm (nhận fresher) |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506128231/) |
-| 5 | LinkedIn | **EON TECH** | Data Engineer Internship | Intern | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4504923417/) |
-| 6 | LinkedIn | **Endava** | Junior Developer (C++/ Python) | Junior | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4504999543/) |
-| 7 | LinkedIn | **WorldQuant** | Software Engineer (C/C++) | Entry (LinkedIn) | Software Engineer | ≥ 2 năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506122456/) |
-| 8 | LinkedIn | **WorldQuant** | Full-stack Engineer (Front-end focus) | Entry (LinkedIn) | Fullstack | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506112905/) |
-| 9 | UIT Forum | **N/A** | TMA Tech Group tuyển dụng Tester Intern dành cho sinh viên năm 3, năm 4 | Intern | IT (chung) | Không ghi số năm |  | 2 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tma-tech-group-tuyen-dung-tester-intern-danh-cho-sinh-vien-nam-3-nam-4/165472) |
+| 5 | LinkedIn | **Endava** | Junior Developer (C++/ Python) | Junior | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4504999543/) |
+| 6 | LinkedIn | **WorldQuant** | Software Engineer (C/C++) | Entry (LinkedIn) | Software Engineer | ≥ 2 năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506122456/) |
+| 7 | LinkedIn | **WorldQuant** | Full-stack Engineer (Front-end focus) | Entry (LinkedIn) | Fullstack | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506112905/) |
+| 8 | UIT Forum | **N/A** | TMA Tech Group tuyển dụng Tester Intern dành cho sinh viên năm 3, năm 4 | Intern | IT (chung) | Không ghi số năm |  | 2 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tma-tech-group-tuyen-dung-tester-intern-danh-cho-sinh-vien-nam-3-nam-4/165472) |
+| 9 | LinkedIn | **EON TECH** | Data Engineer Internship | Intern | Software Engineer | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4504923417/) |
 | 10 | LinkedIn | **CEVA Logistics** | Java Developer (JavaEE, Spring Boot) | Entry (LinkedIn) | Java/Spring | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503586350/) |
 | 11 | LinkedIn | **Akselos** | (Junior) Engineering Developer | Junior | Software Engineer | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503585620/) |
 | 12 | LinkedIn | **CEVA Logistics** | Dotnet Developer (.NET core, Azure Cloud) | Entry (LinkedIn) | .NET/C# | ≥ 2 năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503582602/) |
@@ -1252,12 +1253,12 @@
 | 17 | UIT Forum | **N/A** | Bosch HcP Tuyển dụng / AI DEPLOYMENT & QUALITY DIGITALIZATION INTERN | Intern | IT (chung) | Không ghi số năm |  | 3 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/bosch-hcp-tuyen-dung-ai-deployment-quality-digitalization-intern/165471) |
 | 18 | LinkedIn | **Fusion Marketing** | Thực tập sinh kiểm thử phần mềm | Intern | Software Engineer | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505436333/) |
 | 19 | LinkedIn | **Gameloft Saigon** | AI Engineer Intern (Project: Talking Toy) | Intern | AI/LLM Application | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503168979/) |
-| 20 | LinkedIn | **Ematic Solutions** | Web Developer Intern | Intern | Software Engineer | Không ghi số năm | 💰 có lương | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505193952/) |
-| 21 | LinkedIn | **CEVA Logistics** | Dotnet Developer (Azure, English) | Entry (LinkedIn) | .NET/C# | ≥ 1 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503174788/) |
-| 22 | LinkedIn | **Tetra Pak** | Future Talent - Automation Engineer | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4500665452/) |
-| 23 | LinkedIn | **Tetra Pak** | Future Talent - WCM Engineer | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4500654552/) |
-| 24 | UIT Forum | **N/A** | Ngân hàng ocb tuyển dụng thực tập sinh phòng giải pháp số | Intern | IT (chung) | Không ghi số năm | 💰 có lương | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/ngan-hang-ocb-tuyen-dung-thuc-tap-sinh-phong-giai-phap-so/165453) |
-| 25 | UIT Forum | **N/A** | [Q7, HCM] Tuyển dụng IT Intern | Intern | IT (chung) | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/q7-hcm-tuyen-dung-it-intern/165451) |
+| 20 | LinkedIn | **CEVA Logistics** | Dotnet Developer (Azure, English) | Entry (LinkedIn) | .NET/C# | ≥ 1 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503174788/) |
+| 21 | LinkedIn | **Tetra Pak** | Future Talent - Automation Engineer | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4500665452/) |
+| 22 | LinkedIn | **Tetra Pak** | Future Talent - WCM Engineer | Entry (LinkedIn) | Software Engineer | ≥ 1 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4500654552/) |
+| 23 | UIT Forum | **N/A** | Ngân hàng ocb tuyển dụng thực tập sinh phòng giải pháp số | Intern | IT (chung) | Không ghi số năm | 💰 có lương | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/ngan-hang-ocb-tuyen-dung-thuc-tap-sinh-phong-giai-phap-so/165453) |
+| 24 | UIT Forum | **N/A** | [Q7, HCM] Tuyển dụng IT Intern | Intern | IT (chung) | Không ghi số năm | 🎯 chuyển chính thức, 💰 có lương | 4 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/q7-hcm-tuyen-dung-it-intern/165451) |
+| 25 | LinkedIn | **Ematic Solutions** | Web Developer Intern | Intern | Software Engineer | Không ghi số năm | 💰 có lương | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505193952/) |
 | 26 | LinkedIn | **CBTW APAC** | VN / CW / PHP Engineer | Entry (LinkedIn) | Software Engineer | Không ghi số năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4504570543/) |
 | 27 | UIT Forum | **N/A** | [Q.2] Golden Owl Solutions Tuyển dụng Thực Tập Sinh AI Tháng 12/2026 | Intern | IT (chung) | ≥ 6 tháng | 🎯 chuyển chính thức, 💰 có lương | 8 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/q-2-golden-owl-solutions-tuyen-dung-thuc-tap-sinh-ai-thang-12-2026/165419) |
 | 28 | FIT HCMUS | **N/A** | [Q2] Golden Owl Corporation Tuyển dụng Thực Tập Sinh AI Tháng 12/2026 | Intern | IT (chung) | ≥ 6 tháng | 🎯 chuyển chính thức, 💰 có lương | 8 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17727) |
@@ -1271,7 +1272,7 @@
 | 36 | UIT Forum | **N/A** | [Internship - Q1 - GeoComply] - Machine Learning Engineer Intern | Intern | AI/LLM Application | Không ghi số năm |  | 29 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/internship-q1-geocomply-machine-learning-engineer-intern/165205) |
 | 37 | UIT Forum | **N/A** | [Internship - Q1 - GeoComply] - QA Intern (Anti-Spoofing Testing) | Intern | IT (chung) | Không ghi số năm |  | 29 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/internship-q1-geocomply-qa-intern-anti-spoofing-testing/165204) |
 | 38 | FIT HCMUS | **N/A** | Chương trình thực tập nghiên cứu 2027 tại Viện Kỹ thuật Toyota (TTI), Nhật Bản | Intern | IT (chung) | Không ghi số năm |  | 29 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17689) |
-| 39 | VietnamWorks | **Sunjin Vina Co., Ltd** | Data Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 1 năm |  | 13 hours ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/data-engineer-1798182195046002708-2145939-jv) |
+| 39 | VietnamWorks | **Sunjin Vina Co., Ltd** | Data Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 1 năm |  | 18 hours ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/data-engineer-1798182195046002708-2145939-jv) |
 | 40 | VietnamWorks | **Shinhan Vietnam Finance Company Limited** | Java Developer (Ai-Driven Development) | Chưa rõ — xem JD | Java/Spring | ≥ 2 năm |  | 1 days ago | [VietnamWorks Direct Link](https://www.vietnamworks.com/java-developer-ai-driven-development-1798082605336929332-2145488-jv) |
 | 41 | LinkedIn | **Canonical** | Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 2 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4487868311/) |
 | 42 | LinkedIn | **Dynamics365Lab.io** | Java Software Engineer | Chưa rõ — xem JD | Java/Spring | Không ghi số năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4503645347/) |
