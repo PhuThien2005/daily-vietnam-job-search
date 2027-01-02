@@ -1,8 +1,8 @@
 # Báo cáo tuyển dụng IT — Intern / Fresher / Junior (2027-01-02)
 
-Tìm thấy **29** vị trí phù hợp (Intern: 17, Chưa rõ — xem JD: 8, Fresher: 3, Entry (LinkedIn): 1).
+Tìm thấy **28** vị trí phù hợp (Intern: 17, Chưa rõ — xem JD: 7, Fresher: 3, Entry (LinkedIn): 1).
 
-🌐 *Nguồn (giữ lại / quét được): VietnamWorks 0/51, TopDev 0/0, CareerLink 0/0, ITviec 0/0, UIT Forum 11/16, FIT HCMUS 5/9, HCMUTE 3/24, Ybox 0/0, LinkedIn 10/51*
+🌐 *Nguồn (giữ lại / quét được): VietnamWorks 0/52, TopDev 0/0, CareerLink 0/0, ITviec 0/0, UIT Forum 11/16, FIT HCMUS 5/9, HCMUTE 3/24, Ybox 0/0, LinkedIn 9/51*
 
 🧹 *Đã đọc description / thông tin kinh nghiệm và loại 14 job yêu cầu trên 2 năm kinh nghiệm (danh sách ở cuối file).*
 
@@ -14,7 +14,7 @@ Tìm thấy **29** vị trí phù hợp (Intern: 17, Chưa rõ — xem JD: 8, Fr
 
 | # | Nguồn | Công ty | Vị trí tuyển dụng | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Ngày đăng | Link chi tiết |
 |---|-------|---------|--------------------|-------|-----------|------------------|-----------|-----------|---------------|
-| 1 | LinkedIn | **Chợ Tốt** | Fullstack Engineer Intern | Intern | Fullstack | Không ghi số năm | 💰 có lương | 7 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4492129610/) |
+| 1 | LinkedIn | **Chợ Tốt** | Fullstack Engineer Intern | Intern | Fullstack | Không ghi số năm | 💰 có lương | 13 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4492129610/) |
 | 2 | LinkedIn | **NVIDIA** | Software Engineering Intern, Agentic Log Analysis - 2027 | Intern | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506595624/) |
 | 3 | LinkedIn | **Marvell Technology** | AMS CAD - ML/AI Developer Intern | Intern | AI/LLM Application | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505759384/) |
 | 4 | LinkedIn | **NVIDIA** | Deep Learning Algorithms Engineer Intern, ACOT - 2027 | Intern | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506593643/) |
@@ -38,11 +38,10 @@ Tìm thấy **29** vị trí phù hợp (Intern: 17, Chưa rõ — xem JD: 8, Fr
 | 22 | LinkedIn | **TEECOM JSC** | Data Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505878456/) |
 | 23 | LinkedIn | **Hitachi Digital Services** | AI Engineer | Chưa rõ — xem JD | AI/LLM Application | ≥ 1 năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4465171480/) |
 | 24 | FIT HCMUS | **N/A** | Khoa Công nghệ thông tin tuyển dụng vị trí Chuyên viên | Chưa rõ — xem JD | IT (chung) | Không ghi số năm |  | 5 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17735) |
-| 25 | LinkedIn | **Ampere** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 5 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4474719584/) |
-| 26 | HCMUTE | **N/A** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 18 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1f92a59f1933173abc8b34) |
-| 27 | HCMUTE | **N/A** | Verification Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 21 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1ba93c9f1933173abc8b11) |
-| 28 | UIT Forum | **N/A** | [TOKYO] MISUMI Group Inc. – Web Frontend Engineer (React / Next.js) / 2028 New Graduates | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 22 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tokyo-misumi-group-inc-web-frontend-engineer-react-next-js-2028-new-graduates/165372) |
-| 29 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 28 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
+| 25 | HCMUTE | **N/A** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 18 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1f92a59f1933173abc8b34) |
+| 26 | HCMUTE | **N/A** | Verification Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 21 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1ba93c9f1933173abc8b11) |
+| 27 | UIT Forum | **N/A** | [TOKYO] MISUMI Group Inc. – Web Frontend Engineer (React / Next.js) / 2028 New Graduates | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 22 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tokyo-misumi-group-inc-web-frontend-engineer-react-next-js-2028-new-graduates/165372) |
+| 28 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 28 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
 
 ## ⭐ Ưu tiên ứng tuyển — có cơ hội chuyển chính thức / intern có lương (10)
 
@@ -71,8 +70,8 @@ Tìm thấy **29** vị trí phù hợp (Intern: 17, Chưa rõ — xem JD: 8, Fr
 | 4 | LinkedIn | I-Konect Global | Go Backend Dev | ≥ 5 năm | At least 5 years of experience with one or more programming languages: Golang, C++, C#, Java, Node.js, TypeScript, or JavaScript. | [Link](https://www.linkedin.com/jobs/view/4506516139/) |
 | 5 | LinkedIn | Motorola Solutions | Dot Net System Application Developer | ≥ 3 năm | At least 3 years of experience in relevant technical skill and industry | [Link](https://www.linkedin.com/jobs/view/4373558085/) |
 | 6 | LinkedIn | Hello Clever | Backend Engineer, Integration | ≥ 5 năm | 5+ years of backend engineering, with strong production experience in Ruby and Ruby on Rails. | [Link](https://www.linkedin.com/jobs/view/4506683456/) |
-| 7 | LinkedIn | Trusting Social | Full-Stack AI Engineer | ≥ 4 năm | Full-stack engineering: solid technical foundation with 4+ years of software engineering across backend and frontend (web or mobile) | [Link](https://www.linkedin.com/jobs/view/4505002920/) |
-| 8 | LinkedIn | DXC Technology | Full stack Engineer (AngularJs & Java) | ≥ 5 năm | 5 years of experience in software development. | [Link](https://www.linkedin.com/jobs/view/4446976920/) |
+| 7 | LinkedIn | DXC Technology | Full stack Engineer (AngularJs & Java) | ≥ 5 năm | 5 years of experience in software development. | [Link](https://www.linkedin.com/jobs/view/4446976920/) |
+| 8 | LinkedIn | Trusting Social | Full-Stack AI Engineer | ≥ 4 năm | Full-stack engineering: solid technical foundation with 4+ years of software engineering across backend and frontend (web or mobile) | [Link](https://www.linkedin.com/jobs/view/4505002920/) |
 | 9 | LinkedIn | AS White Global | Fullstack Developer | ≥ 3 năm | 3-5 years of experience with .NET FW/Core, ASP.NET MVC/Core, EF/EF Core, SQL, and frontend (HTML, CSS JavaScript). | [Link](https://www.linkedin.com/jobs/view/4490593499/) |
 | 10 | VietnamWorks | Galaxy Digital Holdings Co., Ltd (GH) | Data Engineer | ≥ 4 năm | VietnamWorks: kinh nghiệm 4 năm | [Link](https://www.vietnamworks.com/data-engineer-2148613-jv) |
 | 11 | VietnamWorks | METACREW COMPANY LIMITED | Full-Stack Developer (AI Integration) | ≥ 7 năm | VietnamWorks: kinh nghiệm 7 năm | [Link](https://www.vietnamworks.com/full-stack-developer-ai-integration-2147290-jv) |

@@ -1254,11 +1254,12 @@
 
 
 
+
 ## 📋 Bảng tổng hợp vị trí đang mở & cần chú ý (Quét tự động)
 
 | # | Nguồn | Công ty | Vị trí tuyển dụng | Level | Nhóm role | Kinh nghiệm (JD) | Điểm cộng | Ngày đăng | Link chi tiết |
 |---|-------|---------|--------------------|-------|-----------|------------------|-----------|-----------|---------------|
-| 1 | LinkedIn | **Chợ Tốt** | Fullstack Engineer Intern | Intern | Fullstack | Không ghi số năm | 💰 có lương | 7 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4492129610/) |
+| 1 | LinkedIn | **Chợ Tốt** | Fullstack Engineer Intern | Intern | Fullstack | Không ghi số năm | 💰 có lương | 13 hours ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4492129610/) |
 | 2 | LinkedIn | **NVIDIA** | Software Engineering Intern, Agentic Log Analysis - 2027 | Intern | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506595624/) |
 | 3 | LinkedIn | **Marvell Technology** | AMS CAD - ML/AI Developer Intern | Intern | AI/LLM Application | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505759384/) |
 | 4 | LinkedIn | **NVIDIA** | Deep Learning Algorithms Engineer Intern, ACOT - 2027 | Intern | Software Engineer | Không ghi số năm |  | 1 day ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4506593643/) |
@@ -1282,11 +1283,10 @@
 | 22 | LinkedIn | **TEECOM JSC** | Data Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 3 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4505878456/) |
 | 23 | LinkedIn | **Hitachi Digital Services** | AI Engineer | Chưa rõ — xem JD | AI/LLM Application | ≥ 1 năm |  | 4 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4465171480/) |
 | 24 | FIT HCMUS | **N/A** | Khoa Công nghệ thông tin tuyển dụng vị trí Chuyên viên | Chưa rõ — xem JD | IT (chung) | Không ghi số năm |  | 5 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17735) |
-| 25 | LinkedIn | **Ampere** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 5 days ago | [LinkedIn Direct Link](https://www.linkedin.com/jobs/view/4474719584/) |
-| 26 | HCMUTE | **N/A** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 18 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1f92a59f1933173abc8b34) |
-| 27 | HCMUTE | **N/A** | Verification Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 21 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1ba93c9f1933173abc8b11) |
-| 28 | UIT Forum | **N/A** | [TOKYO] MISUMI Group Inc. – Web Frontend Engineer (React / Next.js) / 2028 New Graduates | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 22 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tokyo-misumi-group-inc-web-frontend-engineer-react-next-js-2028-new-graduates/165372) |
-| 29 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 28 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
+| 25 | HCMUTE | **N/A** | MTE Software Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 18 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1f92a59f1933173abc8b34) |
+| 26 | HCMUTE | **N/A** | Verification Engineer | Chưa rõ — xem JD | Software Engineer | ≥ 2 năm |  | 21 days ago | [HCMUTE Direct Link](https://careerhub.hcmute.edu.vn/get-jobs/6b1ba93c9f1933173abc8b11) |
+| 27 | UIT Forum | **N/A** | [TOKYO] MISUMI Group Inc. – Web Frontend Engineer (React / Next.js) / 2028 New Graduates | Chưa rõ — xem JD | Software Engineer | Không ghi số năm |  | 22 days ago | [UIT Forum Direct Link](https://forum.uit.edu.vn/t/tokyo-misumi-group-inc-web-frontend-engineer-react-next-js-2028-new-graduates/165372) |
+| 28 | FIT HCMUS | **N/A** | SynergieGlobal - Position: Associate Forward Deployed Engineer (English Required) | Chưa rõ — xem JD | Software Engineer | ≥ 3 tháng |  | 28 days ago | [FIT HCMUS Direct Link](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17706) |
 
 
 *Lưu ý: Bảng trên được cập nhật tự động bằng script quét. Để xem phân tích chuyên sâu cho từng vị trí, vui lòng đối chiếu với phần mô tả ở trên.*
